@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Micro-Task Engine with Completion Logs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="app-deck">
+        <header class="app-header">
+            <div>
+                <h1>Task Manager</h1>
+                <p id="dateDisplay">--</p>
+            </div>
+            <div class="metrics-chip">
+                <span id="completionRatio">0/0</span>
+            </div>
+        </header>
+
+        <div class="progress-bar-container">
+            <div id="progressBar" class="progress-bar-fill"></div>
+        </div>
+
+        <form class="input-bridge" id="todoForm" novalidate>
+            <div class="inputs-wrapper">
+                <input type="text" id="taskInput" placeholder="Initialize a structural milestone..." autocomplete="off">
+                <input type="datetime-local" id="timeInput" required>
+            </div>
+            <button type="submit" aria-label="Commit Pipeline">+</button>
+        </form>
+
+        <section class="ledger-frame">
+            <ul class="task-grid" id="taskGrid">
+                </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
